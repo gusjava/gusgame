@@ -51,7 +51,12 @@ import gus.game5.main.anim1.AnimLorenzAttractor;
 import gus.game5.main.anim1.AnimMandala;
 import gus.game5.main.anim1.AnimMaze;
 import gus.game5.main.anim1.AnimNBody;
+import gus.game5.main.anim1.AnimNeuralAutoencoder;
 import gus.game5.main.anim1.AnimNeuralClassifier;
+import gus.game5.main.anim1.AnimNeuralDigitRecognizer;
+import gus.game5.main.anim1.AnimNeuralMultiClass;
+import gus.game5.main.anim1.AnimNeuralPerceptronLogic;
+import gus.game5.main.anim1.AnimNeuralRegression;
 import gus.game5.main.anim1.AnimPackingAnnealing;
 import gus.game5.main.anim1.AnimParticleLife2;
 import gus.game5.main.anim1.AnimParticleSwarm;
@@ -254,7 +259,12 @@ public class Presentation extends Game {
 				new AnimPackingAnnealing(),
 				new GameCreatureSociety(),
 				new AnimQueensGA(),
-				new AnimNeuralClassifier()
+				new AnimNeuralClassifier(),
+				new AnimNeuralPerceptronLogic(),
+				new AnimNeuralRegression(),
+				new AnimNeuralMultiClass(),
+				new AnimNeuralAutoencoder(),
+				new AnimNeuralDigitRecognizer()
 				);
 
 		Container panel4 = buildPanel(
