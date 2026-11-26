@@ -119,6 +119,7 @@ import gus.game5.main.game.p2.c.board.reversi.v3.GameReversi3;
 import gus.game5.main.game.p2.c.board.tictactoe.v3.GameTicTacToe3;
 import gus.game5.main.game.p2.o.board.ragus1.GameRagus1;
 import gus.game5.main.genetic.GameImageEvolution;
+import gus.game5.main.lander.GameNeuralLander;
 import gus.game5.main.l1.bloon.GameBloon;
 import gus.game5.main.test1.MainBall1;
 import gus.game5.main.test1.MainBall1m;
@@ -264,7 +265,8 @@ public class Presentation extends Game {
 				new AnimNeuralRegression(),
 				new AnimNeuralMultiClass(),
 				new AnimNeuralAutoencoder(),
-				new AnimNeuralDigitRecognizer()
+				new AnimNeuralDigitRecognizer(),
+				new GameNeuralLander()
 				);
 
 		Container panel4 = buildPanel(
