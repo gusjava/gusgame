@@ -77,6 +77,7 @@ import gus.game5.main.anim1.AnimTermites;
 import gus.game5.main.anim1.AnimVacheQuiRit;
 import gus.game5.main.anim1.AnimWaTor;
 import gus.game5.main.anim1.AnimWireworld;
+import gus.game5.main.circuit.GameNeuralCircuit;
 import gus.game5.main.creature.GameCreatureSociety;
 import gus.game5.main.edu.prog.modulo1.EduModulo1;
 import gus.game5.main.game.p1.c.antivirus.GameAntivirus;
@@ -266,7 +267,8 @@ public class Presentation extends Game {
 				new AnimNeuralMultiClass(),
 				new AnimNeuralAutoencoder(),
 				new AnimNeuralDigitRecognizer(),
-				new GameNeuralLander()
+				new GameNeuralLander(),
+				new GameNeuralCircuit()
 				);
 
 		Container panel4 = buildPanel(
