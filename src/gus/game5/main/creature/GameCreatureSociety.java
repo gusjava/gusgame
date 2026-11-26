@@ -1,11 +1,14 @@
 package gus.game5.main.creature;
 
+import static gus.game5.core.util.UtilGui.action;
+
 import java.awt.Color;
 import java.awt.Graphics2D;
 import java.util.List;
 
 import gus.game5.core.game.Game1;
 import gus.game5.core.game.Settings;
+import gus.game5.core.gui.JMenuBar1;
 import gus.game5.core.keyboard.Keyboard;
 import gus.game5.core.point.point2.Point2;
 import gus.game5.core.shape.ShapeList;
@@ -19,6 +22,24 @@ public class GameCreatureSociety extends Game1 {
 		s.setHeight(CreatureConst.GAME_HEIGHT);
 		s.setSleep(CreatureConst.GAME_SPEED);
 		s.setBackground(Color.BLACK);
+	}
+
+	/*
+	 * MENU BAR
+	 */
+
+	private CreatureInspectorFrame inspectorFrame;
+
+	protected void initMenuBar(JMenuBar1 menuBar) {
+		menuBar.add("Debug", action("Inspecteur", this::openInspector));
+	}
+
+	private void openInspector() {
+		if(inspectorFrame==null) {
+			inspectorFrame = new CreatureInspectorFrame(() -> creatureList);
+		}
+		inspectorFrame.setVisible(true);
+		inspectorFrame.toFront();
 	}
 
 	private ShapeList<Food> foodList;

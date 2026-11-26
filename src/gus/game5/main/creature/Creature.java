@@ -16,12 +16,24 @@ public class Creature extends ShapeRound {
 
 	public Creature(Point2 anchor, Genome genome, Color identityColor, int paletteIndex) {
 		super(anchor, CreatureConst.CREATURE_RADIUS, identityColor);
+		this.id = nextId++;
 		this.genome = genome;
 		this.brain = new Brain(genome);
 		this.paletteIndex = paletteIndex;
 		this.energy = CreatureConst.MAX_ENERGY*CreatureConst.INITIAL_ENERGY_RATIO;
 		this.health = CreatureConst.MAX_HEALTH;
 		this.heading = Angle.random();
+	}
+
+	/*
+	 * ID
+	 */
+
+	private static int nextId = 1;
+	private final int id;
+
+	public int getId() {
+		return id;
 	}
 
 	/*
@@ -33,6 +45,10 @@ public class Creature extends ShapeRound {
 
 	public Genome getGenome() {
 		return genome;
+	}
+
+	public Brain getBrain() {
+		return brain;
 	}
 
 	/*
@@ -167,6 +183,10 @@ public class Creature extends ShapeRound {
 		return reproCooldown<=0;
 	}
 
+	public int getReproCooldown() {
+		return reproCooldown;
+	}
+
 	public void startReproCooldown() {
 		reproCooldown = CreatureConst.REPRO_COOLDOWN;
 	}
@@ -184,6 +204,10 @@ public class Creature extends ShapeRound {
 
 	public boolean canAttack() {
 		return attackCooldown<=0;
+	}
+
+	public int getAttackCooldown() {
+		return attackCooldown;
 	}
 
 	public void startAttackCooldown() {

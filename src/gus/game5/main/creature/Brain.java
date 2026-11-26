@@ -16,6 +16,10 @@ public class Brain {
 		return genome;
 	}
 
+	public double[] getLearned() {
+		return learned;
+	}
+
 	/*
 	 * PERCEIVE
 	 */
