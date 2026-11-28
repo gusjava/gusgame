@@ -90,7 +90,7 @@ public class UtilMap {
 	 */
 
 	public static <K, V> List<V> initList(Map<K, List<V>> map, K key) {
-		return init(map, key, ()->new ArrayList<>());
+		return init(map, key, (G<List<V>>) () -> new ArrayList<>());
 	}
 	
 	/*
@@ -98,7 +98,7 @@ public class UtilMap {
 	 */
 
 	public static <K, V> Set<V> initSet(Map<K, Set<V>> map, K key) {
-		return init(map, key, ()->new HashSet<>());
+		return init(map, key, (G<Set<V>>) () -> new HashSet<>());
 	}
 	
 	/*
